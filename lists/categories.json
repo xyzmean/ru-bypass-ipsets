@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-01",
-  "generated_at": "2026-12-01T21:23:36Z",
+  "version": "2026-12-04",
+  "generated_at": "2026-12-04T14:22:17Z",
   "base_url": "https://raw.githubusercontent.com/xyzmean/ru-bypass-ipsets/main/lists",
   "ipsum_min_count": 5000,
   "sources": {
@@ -16,22 +16,22 @@
       "77.88.8.8",
       "8.8.4.4"
     ],
-    "resolved_domains": 16901,
+    "resolved_domains": 14514,
     "resolved_domains_recent": [
+      14514,
       16901,
       16867,
       17147,
       14629,
       17176,
       17156,
-      17156,
-      17277
+      17156
     ],
     "thematic_seeds": {
       "total": 873,
       "in_domain_lists": 775,
       "prefix_only": 98,
-      "behind_shared_proxy": 66
+      "behind_shared_proxy": 50
     }
   },
   "aliases": [
@@ -213,12 +213,12 @@
       "addresses_recent": [
         25600,
         25600,
+        25600,
         26368,
         26112,
         26368,
         26112,
-        26624,
-        26112
+        26624
       ]
     },
     {
@@ -282,8 +282,8 @@
         2816,
         2816,
         2816,
-        3072,
         2816,
+        3072,
         2816,
         2816,
         2816
@@ -357,16 +357,16 @@
       "default_on": false,
       "is_geoblock": false,
       "count": 576,
-      "addresses": 1936640,
+      "addresses": 1935872,
       "addresses_recent": [
+        1935872,
         1936640,
         1936384,
         1937664,
         1938432,
         1938944,
         1938176,
-        1937408,
-        1929984
+        1937408
       ]
     },
     {
@@ -384,7 +384,7 @@
         4225984,
         4225984,
         4225984,
-        4225472,
+        4225984,
         4225472,
         4225472
       ]
@@ -423,10 +423,10 @@
         11536,
         11536,
         11536,
+        11536,
         11472,
         11472,
-        11472,
-        11136
+        11472
       ],
       "renamed_from": [
         "github.lst"
@@ -439,17 +439,17 @@
       "file": "fastly.lst",
       "default_on": false,
       "is_geoblock": false,
-      "count": 118,
-      "addresses": 374272,
+      "count": 115,
+      "addresses": 374528,
       "addresses_recent": [
+        374528,
         374272,
         374272,
         375040,
         374784,
         375040,
         375296,
-        375296,
-        376064
+        375296
       ]
     },
     {
@@ -464,7 +464,7 @@
       "addresses_recent": [
         9216,
         9216,
-        8960,
+        9216,
         8960,
         8960,
         8960,
@@ -499,15 +499,15 @@
       "file": "gcore.lst",
       "default_on": false,
       "is_geoblock": false,
-      "count": 310,
-      "addresses": 117520,
+      "count": 311,
+      "addresses": 117536,
       "addresses_recent": [
+        117536,
         117520,
         118800,
         121104,
         121088,
         128032,
-        125728,
         125728,
         125728
       ]
@@ -544,9 +544,9 @@
       "addresses_recent": [
         5632,
         5632,
+        5632,
         5888,
         5888,
-        6144,
         6144,
         6144,
         6144
@@ -559,17 +559,17 @@
       "file": "imperva.lst",
       "default_on": false,
       "is_geoblock": false,
-      "count": 212,
-      "addresses": 234752,
+      "count": 214,
+      "addresses": 232960,
       "addresses_recent": [
+        232960,
         234752,
         235008,
         234752,
         234752,
         234240,
         234240,
-        234240,
-        234752
+        234240
       ]
     },
     {
@@ -584,10 +584,10 @@
       "addresses_recent": [
         3434240,
         3434240,
+        3434240,
         3433984,
         3433984,
         3433984,
-        3368448,
         3368448,
         3368448
       ]
@@ -599,17 +599,17 @@
       "file": "ovh.lst",
       "default_on": false,
       "is_geoblock": false,
-      "count": 660,
-      "addresses": 4635136,
+      "count": 654,
+      "addresses": 4633344,
       "addresses_recent": [
+        4633344,
         4635136,
         4632320,
         4608768,
         4608256,
         4658688,
         4668928,
-        4668416,
-        4660224
+        4668416
       ]
     },
     {
@@ -623,13 +623,13 @@
       "addresses": 3169536,
       "addresses_recent": [
         3169536,
+        3169536,
         3167488,
         3167488,
         3167488,
         3167488,
         3167488,
-        3164416,
-        3159296
+        3164416
       ]
     },
     {
@@ -639,17 +639,17 @@
       "file": "aws.lst",
       "default_on": false,
       "is_geoblock": false,
-      "count": 5637,
-      "addresses": 174612480,
+      "count": 5649,
+      "addresses": 174610432,
       "addresses_recent": [
+        174610432,
         174612480,
         174609408,
         174605568,
         174600704,
         174605568,
         174599168,
-        174588928,
-        174590976
+        174588928
       ]
     },
     {
@@ -659,17 +659,17 @@
       "file": "rkn.lst",
       "default_on": true,
       "is_geoblock": false,
-      "count": 11459,
-      "addresses": 6401552,
+      "count": 11394,
+      "addresses": 6004176,
       "addresses_recent": [
+        6004176,
         6401552,
         6409072,
         6411744,
         6065936,
         6403728,
         6400864,
-        6412336,
-        6391552
+        6412336
       ],
       "renamed_from": [
         "streaming.lst",
@@ -690,17 +690,17 @@
       "file": "geoblock.lst",
       "default_on": false,
       "is_geoblock": true,
-      "count": 461,
-      "addresses": 216256,
+      "count": 365,
+      "addresses": 179136,
       "addresses_recent": [
+        179136,
         216256,
         224448,
         228288,
         167872,
         221120,
         230592,
-        230080,
-        221376
+        230080
       ],
       "renamed_from": [
         "streaming_GB.lst",
@@ -1195,17 +1195,17 @@
       "file": "rkn_all.lst",
       "default_on": false,
       "is_geoblock": false,
-      "count": 11464,
-      "addresses": 7442944,
+      "count": 11397,
+      "addresses": 7045040,
       "addresses_recent": [
+        7045040,
         7442944,
         7450208,
         7453392,
         7106800,
         7445120,
         7441728,
-        7453728,
-        7424496
+        7453728
       ],
       "aggregate": true
     },
@@ -1216,17 +1216,17 @@
       "file": "ipsum.lst",
       "default_on": true,
       "is_geoblock": false,
-      "count": 11451,
-      "addresses": 7405344,
+      "count": 11386,
+      "addresses": 7007968,
       "addresses_recent": [
+        7007968,
         7405344,
         7412864,
         7415536,
         7069728,
         7407520,
         7404656,
-        7416128,
-        7387152
+        7416128
       ],
       "aggregate": true
     },
@@ -1237,17 +1237,17 @@
       "file": "all.lst",
       "default_on": false,
       "is_geoblock": false,
-      "count": 11736,
-      "addresses": 7695648,
+      "count": 11608,
+      "addresses": 7276544,
       "addresses_recent": [
+        7276544,
         7695648,
         7711888,
         7712256,
         7337616,
         7700144,
         7705200,
-        7710288,
-        7685392
+        7710288
       ],
       "aggregate": true
     },
@@ -1258,17 +1258,17 @@
       "file": "hodca.lst",
       "default_on": false,
       "is_geoblock": false,
-      "count": 7048,
-      "addresses": 202831696,
+      "count": 7054,
+      "addresses": 202825568,
       "addresses_recent": [
+        202825568,
         202831696,
         202825040,
         202804560,
         202803008,
         202862368,
         202802976,
-        202797344,
-        202777040
+        202797344
       ],
       "aggregate": true
     }
@@ -1500,7 +1500,7 @@
       "is_geoblock": false,
       "is_infra": true,
       "prefixes_file": "fastly.lst",
-      "prefixes_count": 118,
+      "prefixes_count": 115,
       "domains_files": [],
       "domains_count": 0
     },
@@ -1536,7 +1536,7 @@
       "is_geoblock": false,
       "is_infra": true,
       "prefixes_file": "gcore.lst",
-      "prefixes_count": 310,
+      "prefixes_count": 311,
       "domains_files": [],
       "domains_count": 0
     },
@@ -1572,7 +1572,7 @@
       "is_geoblock": false,
       "is_infra": true,
       "prefixes_file": "imperva.lst",
-      "prefixes_count": 212,
+      "prefixes_count": 214,
       "domains_files": [],
       "domains_count": 0
     },
@@ -1598,7 +1598,7 @@
       "is_geoblock": false,
       "is_infra": true,
       "prefixes_file": "ovh.lst",
-      "prefixes_count": 660,
+      "prefixes_count": 654,
       "domains_files": [
         "domains/svc_ovh.lst"
       ],
@@ -1626,7 +1626,7 @@
       "is_geoblock": false,
       "is_infra": true,
       "prefixes_file": "aws.lst",
-      "prefixes_count": 5637,
+      "prefixes_count": 5649,
       "domains_files": [],
       "domains_count": 0
     }
