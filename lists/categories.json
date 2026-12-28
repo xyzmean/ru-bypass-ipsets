@@ -771,6 +771,24 @@
       "is_geoblock": true
     },
     {
+      "id": "hodca",
+      "kind": "domains",
+      "name_ru": "Хостинги и CDN",
+      "file": "domains/hodca.lst",
+      "count": 250,
+      "source": "itdoginfo/allow-domains/Categories",
+      "upstream": {
+        "repo": "itdoginfo/allow-domains",
+        "folder": "Categories",
+        "file": "Categories/hodca.lst",
+        "url": "https://github.com/itdoginfo/allow-domains/blob/HEAD/Categories/hodca.lst",
+        "suggest_url": "https://github.com/itdoginfo/allow-domains/issues",
+        "editable_locally": false
+      },
+      "default_on": false,
+      "is_geoblock": false
+    },
+    {
       "id": "news",
       "kind": "domains",
       "name_ru": "Новости",
@@ -829,6 +847,48 @@
       ]
     },
     {
+      "id": "porn",
+      "kind": "domains",
+      "name_ru": "Для взрослых",
+      "file": "domains/porn.lst",
+      "count": 51,
+      "source": "itdoginfo/allow-domains/Categories",
+      "upstream": {
+        "repo": "itdoginfo/allow-domains",
+        "folder": "Categories",
+        "file": "Categories/porn.lst",
+        "url": "https://github.com/itdoginfo/allow-domains/blob/HEAD/Categories/porn.lst",
+        "suggest_url": "https://github.com/itdoginfo/allow-domains/issues",
+        "editable_locally": false
+      },
+      "default_on": false,
+      "is_geoblock": false,
+      "complemented_by": [
+        "own_porn"
+      ]
+    },
+    {
+      "id": "svc_cloudflare",
+      "kind": "domains",
+      "name_ru": "Cloudflare",
+      "file": "domains/svc_cloudflare.lst",
+      "count": 4,
+      "source": "itdoginfo/allow-domains/Services",
+      "upstream": {
+        "repo": "itdoginfo/allow-domains",
+        "folder": "Services",
+        "file": "Services/cloudflare.lst",
+        "url": "https://github.com/itdoginfo/allow-domains/blob/HEAD/Services/cloudflare.lst",
+        "suggest_url": "https://github.com/itdoginfo/allow-domains/issues",
+        "editable_locally": false
+      },
+      "default_on": false,
+      "is_geoblock": false,
+      "same_as_ip": [
+        "cloudflare"
+      ]
+    },
+    {
       "id": "svc_cloudfront",
       "kind": "domains",
       "name_ru": "CloudFront",
@@ -884,6 +944,24 @@
       "same_as_ip": [
         "discord"
       ]
+    },
+    {
+      "id": "svc_google_ai",
+      "kind": "domains",
+      "name_ru": "Google AI",
+      "file": "domains/svc_google_ai.lst",
+      "count": 28,
+      "source": "itdoginfo/allow-domains/Services",
+      "upstream": {
+        "repo": "itdoginfo/allow-domains",
+        "folder": "Services",
+        "file": "Services/google_ai.lst",
+        "url": "https://github.com/itdoginfo/allow-domains/blob/HEAD/Services/google_ai.lst",
+        "suggest_url": "https://github.com/itdoginfo/allow-domains/issues",
+        "editable_locally": false
+      },
+      "default_on": false,
+      "is_geoblock": false
     },
     {
       "id": "svc_google_meet",
@@ -1004,6 +1082,69 @@
       "is_geoblock": false
     },
     {
+      "id": "svc_roblox",
+      "kind": "domains",
+      "name_ru": "Roblox",
+      "file": "domains/svc_roblox.lst",
+      "count": 4,
+      "source": "itdoginfo/allow-domains/Services",
+      "upstream": {
+        "repo": "itdoginfo/allow-domains",
+        "folder": "Services",
+        "file": "Services/roblox.lst",
+        "url": "https://github.com/itdoginfo/allow-domains/blob/HEAD/Services/roblox.lst",
+        "suggest_url": "https://github.com/itdoginfo/allow-domains/issues",
+        "editable_locally": false
+      },
+      "default_on": false,
+      "is_geoblock": false,
+      "same_as_ip": [
+        "roblox"
+      ]
+    },
+    {
+      "id": "svc_telegram",
+      "kind": "domains",
+      "name_ru": "Telegram",
+      "file": "domains/svc_telegram.lst",
+      "count": 20,
+      "source": "itdoginfo/allow-domains/Services",
+      "upstream": {
+        "repo": "itdoginfo/allow-domains",
+        "folder": "Services",
+        "file": "Services/telegram.lst",
+        "url": "https://github.com/itdoginfo/allow-domains/blob/HEAD/Services/telegram.lst",
+        "suggest_url": "https://github.com/itdoginfo/allow-domains/issues",
+        "editable_locally": false
+      },
+      "default_on": false,
+      "is_geoblock": false,
+      "same_as_ip": [
+        "telegram"
+      ]
+    },
+    {
+      "id": "svc_tiktok",
+      "kind": "domains",
+      "name_ru": "TikTok",
+      "file": "domains/svc_tiktok.lst",
+      "count": 16,
+      "source": "itdoginfo/allow-domains/Services",
+      "upstream": {
+        "repo": "itdoginfo/allow-domains",
+        "folder": "Services",
+        "file": "Services/tiktok.lst",
+        "url": "https://github.com/itdoginfo/allow-domains/blob/HEAD/Services/tiktok.lst",
+        "suggest_url": "https://github.com/itdoginfo/allow-domains/issues",
+        "editable_locally": false
+      },
+      "default_on": false,
+      "is_geoblock": false,
+      "same_as_ip": [
+        "tiktok"
+      ]
+    },
+    {
       "id": "svc_twitter",
       "kind": "domains",
       "name_ru": "Twitter / X",
@@ -1022,6 +1163,27 @@
       "is_geoblock": false,
       "same_as_ip": [
         "twitter_x"
+      ]
+    },
+    {
+      "id": "svc_youtube",
+      "kind": "domains",
+      "name_ru": "YouTube",
+      "file": "domains/svc_youtube.lst",
+      "count": 18,
+      "source": "itdoginfo/allow-domains/Services",
+      "upstream": {
+        "repo": "itdoginfo/allow-domains",
+        "folder": "Services",
+        "file": "Services/youtube.lst",
+        "url": "https://github.com/itdoginfo/allow-domains/blob/HEAD/Services/youtube.lst",
+        "suggest_url": "https://github.com/itdoginfo/allow-domains/issues",
+        "editable_locally": false
+      },
+      "default_on": false,
+      "is_geoblock": false,
+      "same_as_ip": [
+        "youtube"
       ]
     }
   ],
